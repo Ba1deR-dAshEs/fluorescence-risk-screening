@@ -1,6 +1,6 @@
 # Risk-Based Screening in Quantitative Fluorescence Microscopy
 
-Official code, full locked-test data (including prediction, reference, and uncertainty arrays), derived summary tables, and experimental protocols for:
+Official code, locked-test data (including prediction, reference, and uncertainty arrays), derived summary tables, and experimental protocols for:
 
 > **Risk-Based Screening Preserves Quantitative Measurements in Fluorescence Microscopy Only Under Observable Failure Modes**  
 > Xi Zeng, [Co-authors]  
@@ -9,7 +9,8 @@ Official code, full locked-test data (including prediction, reference, and uncer
 ## Repository Structure
 
 - `code/pipeline/`: Core Round 6 training, model architectures (`InstanSeg`, `Restormer`, `nnU-Net`, `U-Net`), pixelwise uncertainty and aggregation risk definitions (`4p(1-p)` / `touching_topk`, 8-transform TTA L1 / `topk_mean`), 560-candidate validation sweep, checkpoint audit, and endpoint measurement scripts up to the 2 October 2026 locked evaluation.
-- `data/`: Full locked-test and calibration CSV tables, JSON protocol snapshots, and NPZ/NPY prediction, reference, and uncertainty arrays organized by figure (`data/fig1/`–`data/fig5/`, ~4.8 GB total).
+- `data/fig2/`: Locked-test CSV tables and per-group summary metrics for Figure 2 and Table 1.
+- **Full Intermediate & Prediction Arrays (~4.8 GB, under [GitHub Releases](../../releases))**: Because GitHub limits single-push sizes on the main branch, the complete frozen NPZ/NPY prediction, reference, and uncertainty arrays are provided as downloadable `.zip` archives in **GitHub Releases** (`data_fig1_calibration.zip`, `data_fig1_splits_val_check.zip`, `data_fig3.zip`, `data_fig4.zip`, `data_fig5.zip`). Extract them into `data/` if you wish to inspect raw pixel arrays.
 - `figures/src/`: Statistical analysis and figure-generation scripts (`build_fig2_data.py`, `build_fig345_data.py`, `make_figure1.py`–`make_figure5.py`, `style.py`).
 - `figures/data/`: Derived locked-test CSV tables, rank-correlation summaries, and numerical verification logs for Table 1 and Figures 2–5 (`fig2_source/`).
 - `figures/assets/`: Microscopy thumbnails and gallery crops used to render Figures 1, 3, 4, and 5.

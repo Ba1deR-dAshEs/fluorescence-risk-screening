@@ -1,0 +1,9 @@
+Cross-section profiles digitized from the bitmap of the original Fig. 5 (column e).
+Resolution of the bitmap: about 0.0005 to 0.0015 intensity units per pixel.
+
+row r1 (case a): spines x=155 y=586, 4 y ticks, tick-fit residual x 0.000 px-offset, y 0.0003; 25 restored dots, reference interpolated at 3 of 25 offsets; partly hidden dots at offsets [-10, 1]; restored peak 0.518, reference peak 0.497
+row r2 (case b): spines x=155 y=586, 6 y ticks, tick-fit residual x 0.000 px-offset, y 0.0002; 25 restored dots, reference interpolated at 2 of 25 offsets; partly hidden dots at offsets [-2, -1, 1, 2]; restored peak 0.453, reference peak 0.461
+row r3 (case c): spines x=155 y=585, 3 y ticks, tick-fit residual x 0.000 px-offset, y 0.0001; 25 restored dots, reference interpolated at 0 of 25 offsets; partly hidden dots at offsets [-1, 2, 11]; restored peak 0.378, reference peak 0.390
+row r4 (case d): spines x=155 y=585, 4 y ticks, tick-fit residual x 0.000 px-offset, y 0.0007; 25 restored dots, reference interpolated at 1 of 25 offsets; partly hidden dots at offsets [-10]; restored peak 0.747, reference peak 0.935
+row r5 (case e): spines x=155 y=586, 7 y ticks, tick-fit residual x 0.000 px-offset, y 0.0000; 25 restored dots, reference interpolated at 0 of 25 offsets; partly hidden dots at offsets []; restored peak 0.569, reference peak 0.772
+row r6 (case f): spines x=155 y=586, 4 y ticks, tick-fit residual x 0.000 px-offset, y 0.0005; 25 restored dots, reference interpolated at 0 of 25 offsets; partly hidden dots at offsets []; restored peak 0.645, reference peak 0.834

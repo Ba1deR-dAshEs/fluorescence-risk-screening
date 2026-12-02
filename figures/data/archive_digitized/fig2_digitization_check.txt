@@ -1,0 +1,11 @@
+Digitized 70% readings before pinning, against the values quoted in the manuscript:
+panel a: task +3.04 (published +3.04); measurement -5.39 (published -5.38); meas 95% [-10.27, +0.97]; random -0.09 [-5.26, +5.36]
+panel b: task +3.04 (published +3.04); measurement -7.10 (published -7.08); meas 95% [-21.20, +10.92]; random -1.79 [-20.18, +17.06]
+panel c: task +13.03 (published +13.04); measurement -5.02 (published -5.00); meas 95% [-17.42, +8.21]; random -3.67 [-7.43, -0.10]
+panel d: task +13.03 (published +13.04); measurement -3.44 (published -3.45); meas 95% [-22.02, +17.25]; random -4.42 [-9.07, +0.49]
+panel e: task +4.84 (published +4.82); measurement +11.14 (published +11.11); meas 95% [+3.14, +18.53]; random +0.99 [-5.43, +8.48]
+panel f: task +4.84 (published +4.82); measurement -7.00 (published -6.99); meas 95% [-23.18, +13.28]; random -1.50 [-19.45, +21.00]
+
+Text values for comparison: FMD ROI random -3.7 [-7.4, -0.1]; strong-signal area random -4.5 [-9.1, 0.5];
+BioSR FWHM measurement 95% [3.1, 18.5], random 1.0 [-5.5, 8.5].
+Resolution (px per percentage point): a 24.1, b 11.6, c 13.4, d 9.0, e 20.2, f 10.0

@@ -1,0 +1,16 @@
+task,readout,panel,nonzero_groups,accepted_groups,frozen,adapted,adapted_lo,adapted_hi,gain_pp,gain_lo,gain_hi,fallback,bootstrap_draws
+SEG,Object count,a,50/50,35,-5.38,7.68,-0.35,12.53,13.06,1.51,21.02,0,2000
+SEG,Complete missed-object rate,,11/50,35,14.42,14.42,-28.52,61.67,0.0,0.0,25.3,0,2000
+SEG,Foreground area,b,50/50,35,-7.08,-7.08,-21.34,11.35,0.0,0.0,0.0,1,2000
+SEG,Mean object area,,50/50,35,-2.67,4.82,-0.54,7.48,7.49,0.23,12.26,0,2000
+SEG,Instance error (1 − F1),,50/50,35,-3.27,2.51,-0.53,5.38,5.78,-1.08,10.9,0,2000
+DEN,ROI mean fluorescence,c,30/30,21,-5.0,-2.48,-13.71,13.23,2.52,0.0,19.96,0,2000
+DEN,Strong-signal area,d,30/30,21,-3.45,-3.12,-18.96,21.39,0.33,-1.48,24.87,0,2000
+DEN,Integrated fluorescence,,30/30,21,5.72,5.61,-10.53,24.97,-0.11,-1.53,19.01,0,2000
+DEN,Background-corrected SBR,,30/30,21,8.26,7.22,-2.63,19.18,-1.04,-1.16,14.25,0,2000
+SR,Filament width (FWHM),e,27/27,19,11.11,11.11,3.56,18.53,0.0,0.0,0.0,1,2000
+SR,Skeleton endpoint count,f,27/27,19,-6.99,-11.91,-25.51,15.58,-4.92,-27.83,27.72,0,2000
+SR,Filament continuity,,27/27,19,-11.87,29.55,-5.82,46.45,41.42,-1.71,63.73,0,2000
+SR,Skeleton length,,27/27,19,-11.02,2.96,-16.73,19.6,13.98,-25.09,31.96,0,2000
+SR,Branch count,,27/27,19,-15.23,6.21,-18.08,28.41,21.44,-17.98,45.32,0,2000
+SR,High-frequency energy,,27/27,19,-9.52,16.49,-14.57,41.92,26.0,-12.42,62.19,0,2000

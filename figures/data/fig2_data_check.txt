@@ -1,0 +1,24 @@
+BBBC039: 50 FOVs on 18 plates; accepted counts [25, 28, 30, 32, 35, 38, 40, 42, 45, 48, 50]
+FMD/BioSR reductions recomputed from paired_group_metrics.csv agree with risk_coverage.csv to 1.1e-13 pp
+
+70% target, data versus the numbers printed in manuscript.pdf (task error; downstream readout):
+  panel a: task +3.04 (manuscript +3.04), readout -5.38 (manuscript -5.38), accepted 35/50; readout 95% [-10.29, +0.99]; matched random -0.11 [-5.27, +5.23]
+  panel b: task +3.04 (manuscript +3.04), readout -7.08 (manuscript -7.08), accepted 35/50; readout 95% [-21.09, +10.53]; matched random -1.83 [-19.98, +17.22]
+  panel c: task +13.04 (manuscript +13.04), readout -5.00 (manuscript -5.00), accepted 21/30; readout 95% [-17.44, +8.21]; matched random -3.72 [-7.45, -0.10]
+  panel d: task +13.04 (manuscript +13.04), readout -3.45 (manuscript -3.45), accepted 21/30; readout 95% [-22.03, +17.27]; matched random -4.49 [-9.07, +0.45]
+  panel e: task +4.82 (manuscript +4.82), readout +11.11 (manuscript +11.11), accepted 19/27; readout 95% [+3.12, +18.51]; matched random +0.95 [-5.45, +8.46]
+  panel f: task +4.82 (manuscript +4.82), readout -6.99 (manuscript -6.99), accepted 19/27; readout 95% [-23.17, +13.29]; matched random -1.55 [-19.44, +21.02]
+
+Table 1 as printed versus table1_endpoint_summary.csv: largest difference 0.000 pp over 15 readouts
+  adapter disabled (true fallback): Foreground area, Filament width (FWHM)
+  printed as fallback in Table 1:   Complete missed-object rate, Foreground area, Filament width (FWHM)
+
+Earlier bitmap digitization versus the data (largest absolute difference, pp):
+  task curve                       all panels 0.05   c-f only 0.05
+  readout curve                    all panels 0.08   c-f only 0.08
+  matched random expectation       all panels 0.24   c-f only 0.24
+  readout interval, lower          all panels 0.51   c-f only 0.29
+  readout interval, upper          all panels 0.66   c-f only 0.40
+  matched random range, lower      all panels 0.60   c-f only 0.47
+  matched random range, upper      all panels 0.61   c-f only 0.36
+  (c-f compare two readings of the same numbers; a-b intervals also differ by bootstrap seed.)

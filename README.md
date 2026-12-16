@@ -3,7 +3,7 @@
 Official code, locked-test data (including prediction, reference, and uncertainty arrays), derived summary tables, and experimental protocols for:
 
 > **Risk-Based Screening Preserves Quantitative Measurements in Fluorescence Microscopy Only Under Observable Failure Modes**  
-> Xi Zeng, [Co-authors]  
+> Xi Zeng, Edmund Y. Lam, Yanmin Zhu 
 > *Advanced Imaging* (Special Issue: *Artificial Intelligence for Advanced Imaging*)
 
 ## Repository Structure
